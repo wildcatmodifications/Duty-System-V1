@@ -1,4 +1,4 @@
-Duty System v1.4 - Standalone FiveM resource
+Duty System v1.0 - Standalone FiveM resource
 ======================================
 
 Installation
